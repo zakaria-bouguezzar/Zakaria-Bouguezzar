@@ -154,9 +154,9 @@ A cross-platform mobile application developed as part of a graduation project.
 
 ### 🌐 Portfolio & CV
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://zakariabouguezzar.site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://zakaria-bouguezzar.netlify.app/)
 
-[![CV](https://img.shields.io/badge/CV-View_My_Resume-28A745?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)](https://zakariabouguezzar.site/assets/zakaria_bouguezzar.pdf)
+[![CV](https://img.shields.io/badge/CV-View_My_Resume-28A745?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)](https://zakaria-bouguezzar.netlify.app//assets/zakaria_bouguezzar.pdf)
 
 ---
 
